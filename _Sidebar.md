@@ -1,12 +1,13 @@
 <ul>
-  <a href="/Home"><li>Home</li></a>
-  <a href="/Installation"><li>Installation</li></a>
-  <a href="/Configuration"><li>Configuration</li></a>
-  <a href="/Styling"><li>Styling</li></a>
+  <li><a href="https://github.com/denBot/yasb/wiki/Home">Home</a></li>
+  <li><a href="https://github.com/denBot/yasb/wiki/Installation">Installation</a></li>
+  <li><a href="https://github.com/denBot/yasb/wiki/Configuration">Configuration</a></li>
+  <li><a href="https://github.com/denBot/yasb/wiki/Styling">Styling</a></li>
   <li>Widgets:
     <ul>
-      <a href="/"><li>Example Widget</li></a>
+      <li><a href="https://github.com/denBot/yasb/wiki/Home">Example Widget 1</a></li>
+      <li><a href="https://github.com/denBot/yasb/wiki/Home">Example Widget 2</a></li>
     </ul>
   </li>
-  <a href="/FAQ"><li>FAQ</li></a>
+  <li><a href="https://github.com/denBot/yasb/wiki/FAQ">FAQ</a></li>
 </ul>

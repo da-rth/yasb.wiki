@@ -1,6 +1,8 @@
 Yasb is written using [Python 3.9.0](https://www.python.org/downloads/release/python-390/) and makes use of several features which are not available in earlier versions of Python 3.
 
-**It is highly recommended that you install and run Yasb with Python 3.9.0 or above.** [Install the latest version of Python 3](https://www.python.org/downloads/)
+[Install Python 3.9](https://www.python.org/downloads/)
+
+**NOTE**: Some modules, such as [winrt](https://pypi.org/project/winrt/), **do not yet support Python 3.10**.
 
 ## How are you installing yasb?
 - ~~release - TODO~~

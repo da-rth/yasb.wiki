@@ -5,18 +5,18 @@
   <li><a href="https://github.com/denBot/yasb/wiki/Styling">Styling</a></li>
   <li>Widgets:
     <ul>
-      <li><a href="https://github.com/denBot/yasb/wiki/Widget:-Active-Window">Active Window</a></li>
-      <li><a href="https://github.com/denBot/yasb/wiki/Widget:-Battery">Battery</a></li>
-      <li><a href="https://github.com/denBot/yasb/wiki/Widget:-Clock">Clock</a></li>
-      <li><a href="https://github.com/denBot/yasb/wiki/Widget:-CPU">CPU</a></li>
-      <li><a href="https://github.com/denBot/yasb/wiki/Widget:-Custom">Custom</a></li>
+      <li><a href="https://github.com/denBot/yasb/wiki/Active-Window-Widget">Active Window</a></li>
+      <li><a href="https://github.com/denBot/yasb/wiki/Battery-Widget">Battery</a></li>
+      <li><a href="https://github.com/denBot/yasb/wiki/Clock-Widget">Clock</a></li>
+      <li><a href="https://github.com/denBot/yasb/wiki/CPU-Widget">CPU</a></li>
+      <li><a href="https://github.com/denBot/yasb/wiki/Custom-Widget">Custom</a></li>
       <li>Komorebi:
           <ul>
-              <li><a href="https://github.com/denBot/yasb/wiki/Widget:-Komorebi-Workspaces">Workspaces</a></li>
-              <li><a href="https://github.com/denBot/yasb/wiki/Widget:-Komorebi-Active-Layout">Active Layout</a></li>
+              <li><a href="https://github.com/denBot/yasb/wiki/Komorebi-Workspaces-Widget">Workspaces</a></li>
+              <li><a href="https://github.com/denBot/yasb/wiki/Komorebi-Active-Layout-Widget">Active Layout</a></li>
           </ul>
       </li>
-      <li><a href="https://github.com/denBot/yasb/wiki/Widget:-Memory">Memory</a></li>
+      <li><a href="https://github.com/denBot/yasb/wiki/Memory-Widget">Memory</a></li>
     </ul>
   </li>
   <li><a href="https://github.com/denBot/yasb/wiki/FAQ">FAQ</a></li>

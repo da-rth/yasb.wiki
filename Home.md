@@ -7,3 +7,6 @@ TODO List:
 - [ ] Styling
 - [ ] Widgets Overview
 - [ ] FAQ
+
+
+[Widget Tempalte](https://github.com/denBot/yasb/wiki/Widget:-Template)

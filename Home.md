@@ -9,4 +9,4 @@ TODO List:
 - [ ] FAQ
 
 
-[Widget Tempalte](https://github.com/denBot/yasb/wiki/Widget:-Template)
+[Widget Template](https://github.com/denBot/yasb/wiki/Widget:-Template)

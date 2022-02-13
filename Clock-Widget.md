@@ -28,7 +28,7 @@ The widget [yasb.clock.ClockWidget](https://github.com/denBot/yasb/blob/main/src
 - `"do_nothing"` - does nothing
 
 
-#### Example:
+### Example:
 ```yaml
 example-clock-widget:
     type: "yasb.clock.ClockWidget"

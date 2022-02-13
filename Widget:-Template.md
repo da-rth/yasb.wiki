@@ -22,7 +22,7 @@ The widget type `yasb.example.ExampleWidget` serves as an example widget for Yas
 ##### Available Callbacks
 - `"do_nothing"` - does nothing
 
-#### Example:
+### Example:
 ```yaml
 example-widget:
     type: "yasb.example.ExampleWidget"

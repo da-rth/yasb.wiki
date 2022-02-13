@@ -30,5 +30,7 @@ example-widget:
         ...
 ```
 
-### Styling
-- class: `.example-widget`
+### CSS Selectors
+-  `.clock-widget` 
+	- `.label`
+	- `.label-alt`

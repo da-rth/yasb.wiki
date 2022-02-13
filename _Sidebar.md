@@ -5,7 +5,7 @@
   <li><a href="https://github.com/denBot/yasb/wiki/Styling">Styling</a></li>
   <li>Widgets:
     <ul>
-      <li><a href="https://github.com/denBot/yasb/wiki/Home">Example Widget 1</a></li>
+      <li><a href="https://github.com/denBot/yasb/wiki/Widget-Clock">Clock</a></li>
       <li><a href="https://github.com/denBot/yasb/wiki/Home">Example Widget 2</a></li>
     </ul>
   </li>
